@@ -6,6 +6,10 @@ A version ending in .1, .2 and so on (like 0.91.1) is a small update: fixes, twe
 
 ---
 
+## 0.96
+- Fixed two story leads in the captain's log that read “the The”. Leads already in your log are corrected too.
+- A new tall tale.
+
 ## 0.95
 - **Regions of their own.** Some far regions of space now have their own map, and the only way in or out is the one the story opens to you. No jump, misjump or drive failure can carry you into one by accident, and the starmap shows only the region your ship is in. Saved games carry over on their own.
 - A new tall tale.
