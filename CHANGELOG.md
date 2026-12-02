@@ -6,6 +6,11 @@ A version ending in .1, .2 and so on (like 0.91.1) is a small update: fixes, twe
 
 ---
 
+## 0.98
+- A captain who never took a name is now called “the Captain” everywhere, instead of “Captain Captain”.
+- Updated manual.
+- A new tall tale.
+
 ## 0.97
 - **Reserve battery.** If your rover dies out on a planet and your captain makes it back to the lander on foot, they can carry the lander's reserve battery back out to the rover and drive home. It's heavy, so the suit's air goes faster, and you only get one try each landing.
 - Updated manual.
