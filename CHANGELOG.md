@@ -6,6 +6,11 @@ A version ending in .1, .2 and so on (like 0.91.1) is a small update: fixes, twe
 
 ---
 
+## 0.97
+- **Reserve battery.** If your rover dies out on a planet and your captain makes it back to the lander on foot, they can carry the lander's reserve battery back out to the rover and drive home. It's heavy, so the suit's air goes faster, and you only get one try each landing.
+- Updated manual.
+- A new tall tale.
+
 ## 0.96
 - Fixed two story leads in the captain's log that read “the The”. Leads already in your log are corrected too.
 - A new tall tale.
