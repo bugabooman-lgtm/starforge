@@ -6,6 +6,11 @@ A version ending in .1, .2 and so on (like 0.91.1) is a small update: fixes, twe
 
 ---
 
+## 0.99
+- When the charted frontier grows, the log gives its new distance in whole light-years instead of a long string of decimals.
+- Updated manual.
+- A new tall tale.
+
 ## 0.98
 - A captain who never took a name is now called “the Captain” everywhere, instead of “Captain Captain”.
 - Updated manual.
