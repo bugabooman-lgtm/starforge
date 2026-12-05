@@ -6,6 +6,12 @@ A version ending in .1, .2 and so on (like 0.91.1) is a small update: fixes, twe
 
 ---
 
+## 0.102
+- **Villages.** On some of the most livable worlds live peoples who never left them. Orbital scans can show signs of a settlement; land and drive the rover to it to trade.
+- **Wares.** Each village is famous for one thing it makes. Buy it cheaply at home, and sell it to other villages and starbases, who all value it differently. A crate takes a ton of hold space.
+- Villages need wares from elsewhere for something they're making. Bring them, and they'll pay you well and sell you their finest work. They'll also tell you where to look.
+- A new tall tale.
+
 ## 0.101
 - A world made entirely of crystal now scores 0 for habitability: nothing could live there.
 - A new tall tale.
