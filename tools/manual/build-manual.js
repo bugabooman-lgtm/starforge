@@ -103,7 +103,7 @@ ${secs.map(s => `<div class="sec${BREAK_BEFORE.includes(s.t) ? ' brk first' : ''
 (async () => {
   const tmp = fs.mkdtempSync('/tmp/sfman-');
   fs.writeFileSync(path.join(tmp, 'manual.html'), html);
-  const b = await chromium.launch(); const p = await b.newPage();
+  const b = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {}); const p = await b.newPage();  // CHROME: use an installed Chrome
   await p.goto('file://' + path.join(tmp, 'manual.html'));
   await p.pdf({ path: path.join(tmp, 'body.pdf'), format: 'Letter', preferCSSPageSize: true, printBackground: true });
   await b.close();

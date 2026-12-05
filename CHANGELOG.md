@@ -6,6 +6,13 @@ A version ending in .1, .2 and so on (like 0.91.1) is a small update: fixes, twe
 
 ---
 
+## 0.100
+- **Moons.** Some gas giants now have one or two moons you can land on, listed just under their giant. Not every giant has them. Saved games get theirs too.
+- Rovers no longer land on your own colony worlds either: you visit, as you do at alien colonies. Colony worlds keep no ruins, and the Colony Office won't settle a world with ruins nobody has explored.
+- Fixed a message from the home starbase that could still say “Captain Captain”.
+- Updated manual.
+- A new tall tale.
+
 ## 0.99
 - When the charted frontier grows, the log gives its new distance in whole light-years instead of a long string of decimals.
 - Updated manual.
