@@ -6,6 +6,12 @@ A version ending in .1, .2 and so on (like 0.91.1) is a small update: fixes, twe
 
 ---
 
+## 0.104
+- **Village life.** Every village now has an elder, who takes what you bring for the thing they're making and tells you about it, and a tavern.
+- **At the tavern:** buy a round and someone may tell you of a village you haven't heard of; play Bones against the house; or try ring-stones, three stones at a ringed target.
+- Updated manual.
+- A new tall tale.
+
 ## 0.103
 - **Every village is its own people**, a species found nowhere else, with a name and a look of its own.
 - **Alien trade in wares.** Alien traders and alien colonies buy wares now, and every species is keen on one in particular. They'll tell you which village makes it, and it goes in your rumors.
