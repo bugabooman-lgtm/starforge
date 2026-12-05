@@ -6,6 +6,12 @@ A version ending in .1, .2 and so on (like 0.91.1) is a small update: fixes, twe
 
 ---
 
+## 0.103
+- **Every village is its own people**, a species found nowhere else, with a name and a look of its own.
+- **Alien trade in wares.** Alien traders and alien colonies buy wares now, and every species is keen on one in particular. They'll tell you which village makes it, and it goes in your rumors.
+- Updated manual.
+- A new tall tale.
+
 ## 0.102
 - **Villages.** On some of the most livable worlds live peoples who never left them. Orbital scans can show signs of a settlement; land and drive the rover to it to trade.
 - **Wares.** Each village is famous for one thing it makes. Buy it cheaply at home, and sell it to other villages and starbases, who all value it differently. A crate takes a ton of hold space.
