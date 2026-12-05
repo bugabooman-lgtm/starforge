@@ -6,6 +6,11 @@ A version ending in .1, .2 and so on (like 0.91.1) is a small update: fixes, twe
 
 ---
 
+## 0.105
+- **A new story arc.** Where did the first settlers come from, and were they alone? The old colony may have an answer for captains who travel far.
+- Updated manual.
+- A new tall tale.
+
 ## 0.104
 - **Village life.** Every village now has an elder, who takes what you bring for the thing they're making and tells you about it, and a tavern.
 - **At the tavern:** buy a round and someone may tell you of a village you haven't heard of; play Bones against the house; or try ring-stones, three stones at a ringed target.
