@@ -911,6 +911,7 @@ function dockAt(s){try{warDock(s)}catch(e){}
 // ---------- colonization ----------
 // how livable a world is, 0-100. Your science officer works this out during a full scan.
 function habitability(p){
+  if(p.crystal)return 0;   // nothing lives on a world of crystal
   let h={"Temperate":50,"Ocean":35,"Desert":15,"Rock":10,"Frozen":5,"Molten":-30,"Gas giant":-60,"Asteroid belt":-60}[p.type]||0;
   h+={"Breathable":30,"Thin":12,"Dense":-10,"None":-25,"Toxic":-40,"Corrosive":-50}[p.atmo]||0;
   h+={"Abundant":15,"Moderate":10,"Sparse":5}[p.life]||0;
@@ -4188,7 +4189,8 @@ const TALL_TALES=[
  "A spacer told me there's another galaxy just like ours, star for star, name for name. Same ships, same captains. Only everything out there has a third side to it. She swore she'd flown both, and that the rovers handle better in hers.",
  "There was a captain once who never got round to picking a name, so the logs called them Captain Captain. Then one day the logs started saying \"the Captain\" instead. Nobody on the crew could say who'd fixed it, and the captain wouldn't tell.",
  "A navigator swore to me the edge of the charts moved out a few light-years, and the old chart said exactly how far, to fourteen decimal places. \"Nobody needs that many,\" she said. \"Somebody finally noticed.\"",
- "Old spacers say the makers had the universe nearly finished at ninety-nine. Everyone waited for them to call it done. Instead one of them looked at the gas giants, said \"they look lonely,\" and went back to give a few of them moons. They never did call it done. They just kept counting, right past a hundred."];
+ "Old spacers say the makers had the universe nearly finished at ninety-nine. Everyone waited for them to call it done. Instead one of them looked at the gas giants, said \"they look lonely,\" and went back to give a few of them moons. They never did call it done. They just kept counting, right past a hundred.",
+ "A surveyor told me about a world where the ground sings. Rock, she said, all of it, and thin air you could almost breathe. The Colony Office gave it a score of twenty-two, until someone went down and listened. Now it's a zero, and nobody argues."];
 function tallTale(){const seen=(G.talesHeard=G.talesHeard||[]);let pool=TALL_TALES.map((t,i)=>i).filter(i=>!seen.includes(i));
   if(!pool.length){G.talesHeard=[];pool=TALL_TALES.map((t,i)=>i)}const i=pick(Math.random,pool);G.talesHeard.push(i);return TALL_TALES[i]}
 function talkTo(id){
@@ -5758,7 +5760,7 @@ function ionHtml(){const sh=ship();if(!G.vparts||!G.vparts.length)return "";
 window.addEventListener("keydown",e=>{if(gameMode!=="captain"||!G.ship||typing(e)||!$("modal").hidden||land||(port&&port.open))return;
   if(e.key==="1"){e.preventDefault();toggleShields();if(!enc)renderCaptain()}else if(e.key==="2"){e.preventDefault();toggleArm();if(!enc)renderCaptain()}else if(e.key==="3"){e.preventDefault();if(lanceReady())toggleLance();else toggleIon();if(!enc)renderCaptain()}});
 
-const VERSION="0.100"; // bump with every change
+const VERSION="0.101"; // bump with every change
 
 // =====================================================================
 // ---------- AUTOMATIC BACKUPS THAT SURVIVE CLEARING THE BROWSER ----------

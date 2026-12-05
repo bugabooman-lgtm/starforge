@@ -6,6 +6,10 @@ A version ending in .1, .2 and so on (like 0.91.1) is a small update: fixes, twe
 
 ---
 
+## 0.101
+- A world made entirely of crystal now scores 0 for habitability: nothing could live there.
+- A new tall tale.
+
 ## 0.100
 - **Moons.** Some gas giants now have one or two moons you can land on, listed just under their giant. Not every giant has them. Saved games get theirs too.
 - Rovers no longer land on your own colony worlds either: you visit, as you do at alien colonies. Colony worlds keep no ruins, and the Colony Office won't settle a world with ruins nobody has explored.
