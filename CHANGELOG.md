@@ -6,6 +6,9 @@ A version ending in .1, .2 and so on (like 0.91.1) is a small update: fixes, twe
 
 ---
 
+## 0.105.1
+- Updated manual.
+
 ## 0.105
 - **A new story arc.** Where did the first settlers come from, and were they alone? The old colony may have an answer for captains who travel far.
 - Updated manual.
