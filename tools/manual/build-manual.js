@@ -24,7 +24,7 @@ const MANUAL = grab('MANUAL'), ABOUT = grab('ABOUT');
 const clean = h => h.replace(/<blockquote[\s\S]*?<\/blockquote>\s*/g, '')   // the quote has its own place up front
   .replace(/ style="[^"]*"/g, '').replace(/ target="_blank" rel="noopener"/g, '');
 let about = clean(ABOUT[0].h).replace(/^<h3>Starforge<\/h3>\s*/, '').replace(/<h3>Contact<\/h3>[\s\S]*$/, '');
-const BREAK_BEFORE = ['Known Species', 'Ship & Crew', 'Spaceport', 'Controls'];
+const BREAK_BEFORE = ['Known Species', 'Ship & Crew', 'Spaceport', 'Saving', 'Controls'];
 const ORDER = ['Welcome', 'Known Species', 'The Vael', 'Ship & Crew', 'Spaceport', 'Colonies', 'Exploring', 'Encounters', 'Saving', 'Controls'];
 const secs = ORDER.map(t => MANUAL.find(m => m.t === t)).filter(Boolean);
 const toc = ['About Starforge', ...secs.map(s => s.t)];
@@ -58,6 +58,7 @@ td:first-child { font-weight: bold; white-space: nowrap; }
 tr:nth-child(odd) td { background: #f4f6fa; }
 tr { break-inside: avoid; }
 tr:first-child { break-after: avoid; }
+.tight td { padding-top: 4px; padding-bottom: 4px; }   /* Controls: the long table and the closing note fit one page */
 .sec { break-inside: auto; }
 .brk { break-before: page; }
 .toc { display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; margin: 0 0 22px; }
@@ -96,7 +97,7 @@ tr:first-child { break-after: avoid; }
 <h3 style="margin-top:0">In this manual</h3>
 <div class="toc">${tocCols.map(c => `<div>${c.map(t => `<div>${esc(t)}</div>`).join('')}</div>`).join('')}</div>
 <div class="sec first"><h2>About Starforge</h2>${about}</div>
-${secs.map(s => `<div class="sec${BREAK_BEFORE.includes(s.t) ? ' brk first' : ''}"><h2>${esc(s.t)}</h2>${clean(s.h)}</div>`).join('\n')}
+${secs.map(s => `<div class="sec${BREAK_BEFORE.includes(s.t) ? ' brk first' : ''}${s.t === 'Controls' ? ' tight' : ''}"><h2>${esc(s.t)}</h2>${clean(s.h)}</div>`).join('\n')}
 <div class="end">Starforge ${VERSION} · Beta · This manual describes the game as of version ${VERSION}. Things change quickly, so check the in-game manual for the latest.</div>
 </body></html>`;
 
